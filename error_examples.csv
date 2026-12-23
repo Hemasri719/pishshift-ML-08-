@@ -1,0 +1,7 @@
+error_type,campaign_group,phishing_probability,text
+Missed phishing (false negative),CAMP_13_UNSEEN,0.301,"Shift timing change Good morning, Tomorrow's morning batch has been moved by forty-five minutes; please acknowledge your new slot on the coordinator sheet."
+Missed phishing (false negative),CAMP_13_UNSEEN,0.328,"Friday roster swap Hello, Tomorrow's morning batch has been moved by forty-five minutes; please acknowledge your new slot on the coordinator sheet. Regards, Service Desk"
+Missed phishing (false negative),CAMP_13_UNSEEN,0.378,"Friday roster swap Hello, The duty chart was reshuffled this evening and your slot may have changed, do check the updated list. Please do not reply to this message."
+Legitimate flagged (false positive),LEG_URG_05,0.631,"Statement ready Greetings, A payment of the amount you authorised was processed today, and no action is needed unless it was not you. This is an automated notice."
+Legitimate flagged (false positive),LEG_URG_05,0.613,"Card transaction alert Dear user, Your debit card will expire next month and a replacement is being sent to your registered address. Have a good day."
+Legitimate flagged (false positive),LEG_URG_05,0.601,"Statement ready Hi, Your debit card will expire next month and a replacement is being sent to your registered address. Thank you."

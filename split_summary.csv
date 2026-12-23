@@ -1,0 +1,3 @@
+split,rows,phishing,legitimate,campaigns
+train,320,176,144,20
+holdout_test,128,48,80,8

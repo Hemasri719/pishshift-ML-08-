@@ -1,0 +1,7 @@
+message,phishing_probability,decision,false_positive
+Password reset requested. We received a request to reset the password for your staff accou,0.197,SAFE,False
+"Your reset code will expire in 10 minutes. Enter it in the company app only, and never sha",0.2,SAFE,False
+Urgent: your password expires tomorrow. Please change it from Settings when convenient to ,0.495,ABSTAIN,False
+"Password changed successfully. If this was not you, contact the helpdesk immediately.",0.381,ABSTAIN,False
+Reset instructions were sent to your registered address. Open: hxxps://intranet[.]corp-exa,0.199,SAFE,False
+"We noticed a sign-in from a new laptop. If this was you, no action is needed; otherwise as",0.742,PHISHING,True

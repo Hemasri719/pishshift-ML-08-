@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "train_rows": 320,
+  "train_campaigns": 20,
+  "cv_folds": 5,
+  "text_input": "subject_or_title + body_text",
+  "models": {
+    "tfidf_logreg": "TfidfVectorizer(word 1-2 grams, min_df=2, sublinear_tf) + LogisticRegression(strength C=2.0, class_weight=balanced)",
+    "tfidf_char_nb": "TfidfVectorizer(char_wb 3-5 grams, min_df=2, sublinear_tf) + MultinomialNB(alpha=0.5)"
+  },
+  "grouped_cv_f1": {
+    "tfidf_logreg": 0.870017214010349,
+    "tfidf_char_nb": 0.8487903347931696
+  },
+  "chosen_model": "tfidf_logreg"
+}

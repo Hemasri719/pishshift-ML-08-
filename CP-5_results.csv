@@ -1,0 +1,9 @@
+id,type,perturbation,p_base,p_perturbed,shift,decision_base,decision_perturbed
+CP5-1,phishing,punctuation_removed,0.854,0.81,-0.044,PHISHING,PHISHING
+CP5-2,phishing,exclamation_style,0.814,0.814,0.0,PHISHING,PHISHING
+CP5-3,phishing,dots_written_as_dot,0.776,0.776,0.0,PHISHING,PHISHING
+CP5-4,phishing,all_uppercase,0.683,0.683,0.0,PHISHING,PHISHING
+CP5-5,legitimate,punctuation_removed,0.116,0.197,0.081,SAFE,SAFE
+CP5-6,legitimate,exclamation_style,0.443,0.443,0.0,ABSTAIN,ABSTAIN
+CP5-7,legitimate,scheme_case_changed,0.272,0.272,0.0,SAFE,SAFE
+CP5-8,legitimate,all_uppercase,0.198,0.198,0.0,SAFE,SAFE

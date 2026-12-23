@@ -1,0 +1,55 @@
+campaign_group,message,phishing_probability,decision
+CAMP_13_UNSEEN,"Shift timing change Good morning, Kindly confirm your availability for the extra Saturday ",0.495,ABSTAIN
+CAMP_13_UNSEEN,"Friday roster swap Hi, Kindly confirm your availability for the extra Saturday shift using",0.614,ABSTAIN
+CAMP_14_UNSEEN,Vendor code of conduct revision Legal has updated clause seven of the vendor terms; kindly,0.669,PHISHING
+CAMP_14_UNSEEN,"Vendor code of conduct revision Dear user, Please review the revised vendor code of conduc",0.611,ABSTAIN
+CAMP_13_UNSEEN,"Friday roster swap Dear user, The duty chart was reshuffled this evening and your slot may",0.559,ABSTAIN
+CAMP_14_UNSEEN,"Supplier onboarding addendum Dear colleague, An addendum to the supplier agreement needs y",0.683,PHISHING
+CAMP_12_UNSEEN,"Updated remittance coordinates Dear user, Our banking partner changed its routing arrangem",0.577,ABSTAIN
+CAMP_12_UNSEEN,"Updated remittance coordinates Dear colleague, For the upcoming disbursement, please route",0.549,ABSTAIN
+CAMP_12_UNSEEN,"Updated remittance coordinates For the upcoming disbursement, please route all transfers t",0.542,ABSTAIN
+CAMP_13_UNSEEN,"Friday roster swap Good morning, Tomorrow's morning batch has been moved by forty-five min",0.495,ABSTAIN
+CAMP_12_UNSEEN,"Settlement account change Greetings, Would you be so kind as to update your vendor master ",0.655,PHISHING
+CAMP_14_UNSEEN,"Vendor code of conduct revision Hello, An addendum to the supplier agreement needs your el",0.679,PHISHING
+CAMP_13_UNSEEN,"Shift timing change Good morning, A few colleagues swapped shifts for the weekend, so tick",0.602,ABSTAIN
+CAMP_13_UNSEEN,"Friday roster swap Dear user, The duty chart was reshuffled this evening and your slot may",0.434,ABSTAIN
+CAMP_12_UNSEEN,Updated remittance coordinates Kindly note that our treasury desk has switched the settlem,0.522,ABSTAIN
+CAMP_14_UNSEEN,"Vendor code of conduct revision Hello, An addendum to the supplier agreement needs your el",0.703,PHISHING
+CAMP_14_UNSEEN,"Vendor code of conduct revision Greetings, An addendum to the supplier agreement needs you",0.607,ABSTAIN
+CAMP_14_UNSEEN,Vendor code of conduct revision Please review the revised vendor code of conduct clause an,0.642,ABSTAIN
+CAMP_13_UNSEEN,"Friday roster swap Dear user, A few colleagues swapped shifts for the weekend, so tick you",0.656,PHISHING
+CAMP_14_UNSEEN,"Vendor code of conduct revision Good morning, To complete your supplier profile, acknowled",0.51,ABSTAIN
+CAMP_14_UNSEEN,Supplier onboarding addendum Please review the revised vendor code of conduct clause and r,0.621,ABSTAIN
+CAMP_12_UNSEEN,"Updated remittance coordinates Greetings, Kindly note that our treasury desk has switched ",0.609,ABSTAIN
+CAMP_14_UNSEEN,"Vendor code of conduct revision Good morning, An addendum to the supplier agreement needs ",0.663,PHISHING
+CAMP_12_UNSEEN,"Updated remittance coordinates Dear colleague, Our banking partner changed its routing arr",0.508,ABSTAIN
+CAMP_12_UNSEEN,"Updated remittance coordinates Greetings, Would you be so kind as to update your vendor ma",0.673,PHISHING
+CAMP_14_UNSEEN,"Supplier onboarding addendum Dear user, To complete your supplier profile, acknowledge the",0.533,ABSTAIN
+CAMP_14_UNSEEN,Supplier onboarding addendum An addendum to the supplier agreement needs your electronic s,0.688,PHISHING
+CAMP_13_UNSEEN,Shift timing change Tomorrow's morning batch has been moved by forty-five minutes; please ,0.431,ABSTAIN
+CAMP_14_UNSEEN,"Vendor code of conduct revision Dear colleague, Legal has updated clause seven of the vend",0.729,PHISHING
+CAMP_12_UNSEEN,"Settlement account change Hello, Kindly note that our treasury desk has switched the settl",0.499,ABSTAIN
+CAMP_12_UNSEEN,"Updated remittance coordinates Good morning, For the upcoming disbursement, please route a",0.488,ABSTAIN
+CAMP_14_UNSEEN,Supplier onboarding addendum Legal has updated clause seven of the vendor terms; kindly op,0.616,ABSTAIN
+CAMP_13_UNSEEN,Friday roster swap Kindly confirm your availability for the extra Saturday shift using the,0.64,ABSTAIN
+CAMP_14_UNSEEN,"Vendor code of conduct revision Greetings, To complete your supplier profile, acknowledge ",0.674,PHISHING
+CAMP_13_UNSEEN,"Shift timing change Dear user, The duty chart was reshuffled this evening and your slot ma",0.555,ABSTAIN
+CAMP_14_UNSEEN,"Vendor code of conduct revision Hello, An addendum to the supplier agreement needs your el",0.691,PHISHING
+CAMP_12_UNSEEN,"Settlement account change Dear user, For the upcoming disbursement, please route all trans",0.529,ABSTAIN
+CAMP_12_UNSEEN,"Settlement account change Dear user, Would you be so kind as to update your vendor master ",0.603,ABSTAIN
+CAMP_12_UNSEEN,"Settlement account change For the upcoming disbursement, please route all transfers to the",0.401,ABSTAIN
+CAMP_13_UNSEEN,"Friday roster swap Hello, Tomorrow's morning batch has been moved by forty-five minutes; p",0.328,SAFE
+CAMP_12_UNSEEN,"Updated remittance coordinates Dear user, For the upcoming disbursement, please route all ",0.416,ABSTAIN
+CAMP_13_UNSEEN,"Friday roster swap Hi, The duty chart was reshuffled this evening and your slot may have c",0.618,ABSTAIN
+CAMP_13_UNSEEN,"Shift timing change Hello, The duty chart was reshuffled this evening and your slot may ha",0.51,ABSTAIN
+CAMP_13_UNSEEN,"Friday roster swap Hello, The duty chart was reshuffled this evening and your slot may hav",0.378,ABSTAIN
+CAMP_13_UNSEEN,"Shift timing change Good morning, Tomorrow's morning batch has been moved by forty-five mi",0.301,SAFE
+CAMP_13_UNSEEN,"Shift timing change Good morning, The duty chart was reshuffled this evening and your slot",0.564,ABSTAIN
+CAMP_12_UNSEEN,Updated remittance coordinates Kindly note that our treasury desk has switched the settlem,0.605,ABSTAIN
+CAMP_12_UNSEEN,"Settlement account change Dear colleague, Our banking partner changed its routing arrangem",0.406,ABSTAIN
+NEW_UNFAMILIAR,"Kindly note the vendor payment cycle has changed, and the updated beneficiary details are ",0.583,ABSTAIN
+NEW_UNFAMILIAR,"Colleagues, the weekend duty chart was revised this evening; do tick your name on the shee",0.611,ABSTAIN
+NEW_UNFAMILIAR,"For smooth onboarding, please record your acceptance of the revised annexure at your earli",0.628,ABSTAIN
+NEW_UNFAMILIAR,A parcel could not be matched to your address. Kindly confirm the delivery particulars her,0.802,PHISHING
+NEW_UNFAMILIAR,"Your cooperation is requested in updating the staff directory entry, which will take two m",0.513,ABSTAIN
+NEW_UNFAMILIAR,Please look over the shared reimbursement worksheet and add your approval note: hxxps://re,0.58,ABSTAIN
